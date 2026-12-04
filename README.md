@@ -1,5 +1,5 @@
 ## Compose sample application
-### Python/Flask application First Change
+### Python/Flask application
 
 Project structure:
 ```
